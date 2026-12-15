@@ -1,9 +1,7 @@
 # About Me
-- 👋 Hi, I'm Remington Steele
-- 👀 I'm interested in backend systems, AI/ML infrastructure, cloud engineering, and systems administration across Unix/Linux environments.
-- 🌱 I'm a Backend Engineering Lead @SDSU Digital Innovation Lab, working with Go, Python, and scalable architectures.
-- 💞️ I'm looking to collaborate on projects involving distributed systems, performance optimization, or production-grade AI applications.
-- 🎓 I'm currently pursuing my Bachelor's in Computer Science at San Diego State University (graduating May 2026).
+- 👋 Hey, I'm Remington Steele. I like building things.
+- 💻 Software Engineer at Moebius Solutions.
+- 🎓 B.S. in Computer Science from San Diego State University.
 
 <!--
 **remsteele/remsteele** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
